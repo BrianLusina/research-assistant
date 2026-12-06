@@ -5,7 +5,7 @@ description = "AI powered research assistant"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "crewai>=1.15.45",
+    "crewai>=1.15.48",
     "dotenv>=0.9.9",
     "langchain>=1.5.2",
     "langchain-openai>=1.8.5",
