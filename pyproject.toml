@@ -12,7 +12,7 @@ dependencies = [
     "openai>=2.53.0",
     "reportlab>=5.2.0",
     "requests>=2.34.2",
-    "streamlit>=1.68.0",
+    "streamlit>=1.69.0",
 ]
 
 [dependency-groups]
